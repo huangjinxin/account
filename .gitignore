@@ -1,0 +1,17 @@
+# Xcode
+*.xcworkspace
+xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+Pods/
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+Packages/
+
+# macOS
+.DS_Store
